@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{5368ac5e-1438-4809-a413-4cfd3e20b05c}">
+		<property name="assetPath">
+			<value>Walk/Stone/SJump1.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.49934240362811794</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a5cb9304-c191-4280-9956-13f7c90a1a86}</destination>
+		</relationship>
+	</object>
+</objects>

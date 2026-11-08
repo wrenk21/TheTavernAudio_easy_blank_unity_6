@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{6da1a25b-5564-49ca-bc5a-4123f7de2d24}">
+		<property name="assetPath">
+			<value>Walk/Wood/WJump4.flac</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.3072108843537415</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{a5cb9304-c191-4280-9956-13f7c90a1a86}</destination>
+		</relationship>
+	</object>
+</objects>
